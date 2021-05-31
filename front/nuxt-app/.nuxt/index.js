@@ -12,7 +12,7 @@ import { setContext, getLocation, getRouteData, normalizeError } from './utils'
 
 /* Plugins */
 
-import nuxt_plugin_axios_781b7f8a from 'nuxt_plugin_axios_781b7f8a' // Source: .\\axios.js (mode: 'all')
+import nuxt_plugin_axios_e3470a6e from 'nuxt_plugin_axios_e3470a6e' // Source: .\\axios.js (mode: 'all')
 import nuxt_plugin_axios_3566aa80 from 'nuxt_plugin_axios_3566aa80' // Source: ..\\plugins\\axios (mode: 'all')
 
 // Component: <ClientOnly>
@@ -173,8 +173,8 @@ async function createApp(ssrContext, config = {}) {
   }
   // Plugin execution
 
-  if (typeof nuxt_plugin_axios_781b7f8a === 'function') {
-    await nuxt_plugin_axios_781b7f8a(app.context, inject)
+  if (typeof nuxt_plugin_axios_e3470a6e === 'function') {
+    await nuxt_plugin_axios_e3470a6e(app.context, inject)
   }
 
   if (typeof nuxt_plugin_axios_3566aa80 === 'function') {

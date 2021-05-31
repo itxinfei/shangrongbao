@@ -4,14 +4,14 @@ import { normalizeURL } from '@nuxt/ufo'
 import { interopDefault } from './utils'
 import scrollBehavior from './router.scrollBehavior.js'
 
-const _2b2ce5ce = () => interopDefault(import('..\\pages\\about.vue' /* webpackChunkName: "pages/about" */))
-const _832533f8 = () => interopDefault(import('..\\pages\\lend\\index.vue' /* webpackChunkName: "pages/lend/index" */))
-const _6fe4399a = () => interopDefault(import('..\\pages\\user.vue' /* webpackChunkName: "pages/user" */))
-const _4a60f9a8 = () => interopDefault(import('..\\pages\\user\\index.vue' /* webpackChunkName: "pages/user/index" */))
-const _e7ae76c8 = () => interopDefault(import('..\\pages\\user\\user1.vue' /* webpackChunkName: "pages/user/user1" */))
-const _e79247c6 = () => interopDefault(import('..\\pages\\user\\user2.vue' /* webpackChunkName: "pages/user/user2" */))
-const _5935cd28 = () => interopDefault(import('..\\pages\\lend\\_id.vue' /* webpackChunkName: "pages/lend/_id" */))
-const _4ae4c093 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
+const _34b9c828 = () => interopDefault(import('..\\pages\\about.vue' /* webpackChunkName: "pages/about" */))
+const _0bde0da2 = () => interopDefault(import('..\\pages\\lend\\index.vue' /* webpackChunkName: "pages/lend/index" */))
+const _54dfc7bc = () => interopDefault(import('..\\pages\\user.vue' /* webpackChunkName: "pages/user" */))
+const _d05cbd74 = () => interopDefault(import('..\\pages\\user\\index.vue' /* webpackChunkName: "pages/user/index" */))
+const _4ccd278c = () => interopDefault(import('..\\pages\\user\\user1.vue' /* webpackChunkName: "pages/user/user1" */))
+const _4cb0f88a = () => interopDefault(import('..\\pages\\user\\user2.vue' /* webpackChunkName: "pages/user/user2" */))
+const _5d77108a = () => interopDefault(import('..\\pages\\lend\\_id.vue' /* webpackChunkName: "pages/lend/_id" */))
+const _055af6b1 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
 
 // TODO: remove in Nuxt 3
 const emptyFn = () => {}
@@ -31,35 +31,35 @@ export const routerOptions = {
 
   routes: [{
     path: "/about",
-    component: _2b2ce5ce,
+    component: _34b9c828,
     name: "about"
   }, {
     path: "/lend",
-    component: _832533f8,
+    component: _0bde0da2,
     name: "lend"
   }, {
     path: "/user",
-    component: _6fe4399a,
+    component: _54dfc7bc,
     children: [{
       path: "",
-      component: _4a60f9a8,
+      component: _d05cbd74,
       name: "user"
     }, {
       path: "user1",
-      component: _e7ae76c8,
+      component: _4ccd278c,
       name: "user-user1"
     }, {
       path: "user2",
-      component: _e79247c6,
+      component: _4cb0f88a,
       name: "user-user2"
     }]
   }, {
     path: "/lend/:id",
-    component: _5935cd28,
+    component: _5d77108a,
     name: "lend-id"
   }, {
     path: "/",
-    component: _4ae4c093,
+    component: _055af6b1,
     name: "index"
   }],
 
